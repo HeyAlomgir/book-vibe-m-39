@@ -1,0 +1,23 @@
+import { Component, StrictMode } from 'react'
+import { createRoot } from 'react-dom/client'
+import './index.css'
+import App from './App.jsx'
+
+import { RouterProvider } from 'react-router/dom'
+import { router } from './Routs/Routs.jsx'
+import BookContextProvaider from './Context/BookContextProvaider.jsx'
+import { ToastContainer } from 'react-toastify'
+
+
+
+
+
+createRoot(document.getElementById('root')).render(
+  <StrictMode>
+    <BookContextProvaider>
+         <RouterProvider router={router}></RouterProvider>
+
+         <ToastContainer></ToastContainer>
+    </BookContextProvaider>
+  </StrictMode>,
+)
